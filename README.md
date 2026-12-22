@@ -1,12 +1,12 @@
-# goit-markup-hw-03
+# goit-markup-hw-04
 
 Домашнє завдання з HTML та CSS: односторінковий сайт **WebStudio**.
-У цій роботі додано стилізацію геометрії та позиціювання елементів за макетом.
+У цій роботі додано фонове зображення, SVG-спрайт іконок, псевдоелементи та ефекти hover з переходами.
 
 ## Посилання
 
-- Репозиторій: https://github.com/olenayenkova-lang/goit-markup-hw-03
-- Жива сторінка: https://olenayenkova-lang.github.io/goit-markup-hw-03/
+- Репозиторій: https://github.com/olenayenkova-lang/goit-markup-hw-04
+- Жива сторінка: https://olenayenkova-lang.github.io/goit-markup-hw-04/
 
 ## Опис
 
@@ -17,7 +17,7 @@ Features, Team і Portfolio та футера. Розмітка семантич
 ## Структура проєкту
 
 ```
-goit-markup-hw-03/
+goit-markup-hw-04/
 ├── css/
 │   ├── main.css
 │   ├── common.css
@@ -27,7 +27,7 @@ goit-markup-hw-03/
 │   ├── team.css
 │   ├── portfolio.css
 │   └── footer.css
-├── images/
+├── images/ (hero.jpg, icons.svg, фото)
 ├── index.html
 ├── README.md
 └── .gitignore
@@ -43,12 +43,13 @@ goit-markup-hw-03/
 
 ## Запуск
 
-Відкрийте `index.html` у браузері або запустіть його через розширення
-Live Server у VS Code.
+Запускайте сторінку лише через розширення
+Live Server у VS Code (інакше SVG-іконки не відображаються).
 
 ## Технології
 
 - HTML5
-- CSS3 (Flexbox)
+- CSS3 (Flexbox, переходи, псевдоелементи)
+- SVG-спрайт
 - modern-normalize
 - Prettier
