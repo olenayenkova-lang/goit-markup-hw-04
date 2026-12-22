@@ -1,0 +1,13 @@
+# Залежності
+node_modules/
+
+# Системні файли
+.DS_Store
+Thumbs.db
+
+# Редактори
+.vscode/
+.idea/
+
+# Логи
+*.log
